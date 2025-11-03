@@ -1,14 +1,26 @@
+# === Core Flask & server ===
+flask
+gunicorn
+python-dotenv
+
+# === PDF handling ===
+PyPDF2
+PyMuPDF  # cung cấp module fitz, không cần ghi fitz riêng
+
+# === AI & Google ===
+google-generativeai
+langchain
+langchain-google-genai
+
+# === Deep learning (ResNet50) ===
 torch
 torchvision
-google-generativeai
-flask
-pillow
+
+# === ML utilities ===
 numpy
-PyMuPDF
-langchain
+scikit-learn
 sentence-transformers
 faiss-cpu
-fitz
-langchain-google-genai
-python-dotenv
-gunicorn
+
+# === Image processing ===
+pillow
