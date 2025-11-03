@@ -11,3 +11,4 @@ faiss-cpu
 fitz
 langchain-google-genai
 python-dotenv
+gunicorn
